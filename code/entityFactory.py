@@ -15,7 +15,7 @@ class EntityFactory:
         match entity_name:
             case 'Level1Bg':
                 list_bg=[]
-                for i in range(7):
+                for i in range(1):
                     list_bg.append(Background(f'Level1Bg{i}', (i * WIN_WIDTH, 0)))
                     list_bg.append(Background(f'Level1Bg{i}', (WIN_WIDTH, 0)))
                 return list_bg
@@ -26,6 +26,6 @@ class EntityFactory:
             case 'Enemy1':
                 return Enemy('Enemy1', (WIN_WIDTH + 10, random.randint(40, WIN_HEIGHT - 40)))
             case 'Enemy2':
-                return Enemy('Enemy2', (WIN_WIDTH + 10, random.randint(40, WIN_HEIGHT - 40)))
+                return Enemy('Enemy2', (WIN_WIDTH + 10, random.randint(40, WIN_HEIGHT - 100)))
 
 
