@@ -1,6 +1,7 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
 import pygame
+import sys
 from pygame import Rect, Surface
 from pygame.font import Font
 
@@ -41,7 +42,7 @@ class Menu:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     pygame.quit()  # Close Windown
-                    quit()  # End Pygame
+                    sys.exit()  # End Pygame
                 if event.type == pygame.KEYDOWN:
                     if event.key == pygame.K_DOWN: # Comando para clicar para baixo no menu
                         if menu_option < len(MENU_OPTION) -1:

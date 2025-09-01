@@ -35,7 +35,7 @@ class Game:
                 score.show()
             elif menu_return == MENU_OPTION[4]:
                 pygame.quit()  # Close Window
-                quit()  # end pygame
+                sys.exit()  # end pygame
             else:
                 pygame.quit()
                 sys.exit()
