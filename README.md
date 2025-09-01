@@ -16,7 +16,7 @@ Score is saved in database (SQLite3))
 
 GAME MENU
 
-![Menu](https://github.com/user-attachments/assets/c9524f59-6ebd-443a-82c0-53b63eb2128f)
+![Menu](https://github.com/mATHxa/FirstGame2D_Python/blob/main/code/menu.py)
 
 GAME LEVEL 1
 
