@@ -1,5 +1,5 @@
 
-![alt text](https://github.com/mATHxa/FirstGame2D_Python/blob/main/assets/Player1.png?raw=true "Combat Stars") Combat Stars ![alt text](https://github.com/mATHxa/FirstGame2D_Python/blob/main/assets/Player1.png?raw=true "Combat Stars")
+![alt text](https://github.com/mATHxa/FirstGame2D_Python/blob/main/assets/Player1.png?raw=true "Combat Stars") # Combat Stars ![alt text](https://github.com/mATHxa/FirstGame2D_Python/blob/main/assets/Player1.png?raw=true "Combat Stars")
 ===============
  
 
