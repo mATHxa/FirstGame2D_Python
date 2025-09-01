@@ -5,13 +5,16 @@
 
 ### About
 
-Mountain Shooter is a 2D arcade game developed with Pygame. The game has 2 levels and each level level end with a timeout event.
-Can be played coop (2 players).
-Score is saved in database (SQLite3))
+Combat Stars
 
+Combat Stars is a 2D arcade-style game developed in Python with Pygame as a college project.
 
-### Feel free if you want to contribute.
+The game has 2 levels, each ending with a timeout event.
+It can be played in co-op mode (2 players) and the score is stored in an SQLite3 database.
 
+Contribution
+
+This is a college project, but feel free to contribute with improvements, fixes, or new ideas.
 
 
 GAME MENU
